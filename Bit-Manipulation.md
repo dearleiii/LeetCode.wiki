@@ -76,3 +76,12 @@ n | (1 << (k - 1))
 
 
 ### Toggle the k-th bit 
+
+`	return n ^ (1 << (k - 1));`
+
+
+## [Hacks 3](https://www.techiedelight.com/bit-hacks-part-3-playing-rightmost-set-bit-number/)
+
+### Unset the rightmost set bit of a number 
+
+### 
