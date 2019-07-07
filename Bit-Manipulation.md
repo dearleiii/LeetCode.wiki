@@ -60,4 +60,20 @@ Does a "bitwise exclusive or". Each bit of the output is the same as the corresp
 
 ## [Hacks 2](https://www.techiedelight.com/bit-hacks-part-2-playing-kth-bit/)
 
+### Turn off k-th bit 
+
+n & ~(1 << (k - 1))
+
+### Turn on k-th bit 
+
+n | (1 << (k - 1))
+
+### Check if k-th bit is set for a number 
+
+`	return n & (1 << (k - 1));`
+
+<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/neg_sign.png" width="600" >
+
+
+### Toggle the k-th bit 
 
