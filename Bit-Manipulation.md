@@ -72,8 +72,7 @@ n | (1 << (k - 1))
 
 `	return n & (1 << (k - 1));`
 
-<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/neg_sign.png" width="600" >
+<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/kth_bit_set.png" width="300" >
 
 
 ### Toggle the k-th bit 
-
