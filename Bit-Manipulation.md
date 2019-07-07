@@ -84,4 +84,14 @@ n | (1 << (k - 1))
 
 ### Unset the rightmost set bit of a number 
 
-### 
+n & (n - 1)
+
+Since (n - 1) will have all the bits flipped after the rightmost set bit of n 
+
+<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/unset_lsbits.png" width="300" >
+
+
+## Problems 
+
+### [Swap two bits in a given integer](https://www.geeksforgeeks.org/how-to-swap-two-bits-in-a-given-integer/)? 
+
