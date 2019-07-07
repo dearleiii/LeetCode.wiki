@@ -4,6 +4,15 @@ With sign magnitude we designate one of the bits (usually the far left, also kno
 * 1000011 = -3
 * 0000011 = 3
 
+### 1's complement 
+1’s complement of a binary number is another binary number obtained by toggling all bits in it, i.e., transforming the 0 bit to 1 and the 1 bit to 0.
+
+### 2's complement 
+2’s complement of a binary number is 1 added to the 1’s complement of the binary number.
+
+### Negative number 
+[2's complement : Neg](https://www.cs.nmsu.edu/~hdp/cs273/notes/neg.html)
+
 ## [Hacks 1](https://www.techiedelight.com/bit-hacks-part-1-basic/)
 ### problem 1: Determine whether an integer is even / odd 
 `if (n & 1) == 1:`
@@ -14,4 +23,5 @@ With sign magnitude we designate one of the bits (usually the far left, also kno
 
 `(x ^ y) < 0`
 
-### 
+### Add 1 to a given integer 
+
