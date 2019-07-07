@@ -28,3 +28,19 @@ With sign magnitude we designate one of the bits (usually the far left, also kno
 `(x ^ y) < 0`
 
 ### Add 1 to a given integer 
+
+-x = ~x + 1
+-~x = x + 1 # ~x: invert all bits 
+
+`		System.out.println(x + " + " + 1 + " is " + -~x);`
+
+### Swap two numbers without using additional variables 
+
+**XOR operator** : x ^ x = 0
+
+`if (x != y)`
+	`{`
+		`x = x ^ y;`
+		`y = x ^ y;`
+		`x = x ^ y;`
+	`}`
