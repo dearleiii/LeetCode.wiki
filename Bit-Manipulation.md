@@ -11,7 +11,11 @@ With sign magnitude we designate one of the bits (usually the far left, also kno
 2’s complement of a binary number is 1 added to the 1’s complement of the binary number.
 
 ### Negative number 
-[2's complement : Neg](https://www.cs.nmsu.edu/~hdp/cs273/notes/neg.html)
+[2's complement : Neg](https://www.youtube.com/watch?v=4qH4unVtJkE)
+
+<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/neg_sign.png" width="600" >
+<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/neg_one.png" width="600" >
+<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/neg_twos.png" width="600" >
 
 ## [Hacks 1](https://www.techiedelight.com/bit-hacks-part-1-basic/)
 ### problem 1: Determine whether an integer is even / odd 
@@ -24,4 +28,3 @@ With sign magnitude we designate one of the bits (usually the far left, also kno
 `(x ^ y) < 0`
 
 ### Add 1 to a given integer 
-
