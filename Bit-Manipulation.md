@@ -28,7 +28,7 @@ Returns x with the bits shifted to the left by y places (and new bits on the rig
 **x ^ y**
 
 Does a "bitwise exclusive or". Each bit of the output is the same as the corresponding bit in x if that bit in y is 0, and it's the complement of the bit in x if that bit in y is 1.
-
+<img src="http://hyperphysics.phy-astr.gsu.edu/hbase/Electronic/ietron/xor.gif" width="300" >
 
 ## [Hacks 1](https://www.techiedelight.com/bit-hacks-part-1-basic/)
 ### problem 1: Determine whether an integer is even / odd 
@@ -49,7 +49,7 @@ Does a "bitwise exclusive or". Each bit of the output is the same as the corresp
 
 ### Swap two numbers without using additional variables 
 
-**XOR operator** : x ^ x = 0
+**XOR operator** : Property: x ^ x = 0
 
 `if (x != y)`
 	`{`
@@ -57,3 +57,7 @@ Does a "bitwise exclusive or". Each bit of the output is the same as the corresp
 		`y = x ^ y;`
 		`x = x ^ y;`
 	`}`
+
+## [Hacks 2](https://www.techiedelight.com/bit-hacks-part-2-playing-kth-bit/)
+
+
