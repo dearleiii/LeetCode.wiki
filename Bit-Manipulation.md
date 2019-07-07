@@ -88,10 +88,15 @@ n & (n - 1)
 
 Since (n - 1) will have all the bits flipped after the rightmost set bit of n 
 
-<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/unset_lsbits.png" width="300" >
+<img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/unset_lsbits.png" width="400" >
 
 
 ## Problems 
 
 ### [Swap two bits in a given integer](https://www.geeksforgeeks.org/how-to-swap-two-bits-in-a-given-integer/)? 
 
+### [Swap two numbers without using a temporary variable](https://www.geeksforgeeks.org/swap-two-numbers-without-using-temporary-variable/)
+
+### [Rotate bits of a number ](https://www.geeksforgeeks.org/rotate-bits-of-an-integer/)
+
+### [Swap all odd and even bits ](https://www.geeksforgeeks.org/swap-all-odd-and-even-bits/)
