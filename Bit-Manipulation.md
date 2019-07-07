@@ -17,6 +17,19 @@ With sign magnitude we designate one of the bits (usually the far left, also kno
 <img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/neg_one.png" width="600" >
 <img src="https://raw.githubusercontent.com/dearleiii/LeetCode/master/wiki_imgs/neg_twos.png" width="600" >
 
+### Operators in programming 
+
+[FAQ: What do the operators <<, >>, &, |, ~, and ^ do?](https://wiki.python.org/moin/BitwiseOperators)
+
+**x << y**
+
+Returns x with the bits shifted to the left by y places (and new bits on the right-hand-side are zeros). This is the same as multiplying x by 2**y.
+
+**x ^ y**
+
+Does a "bitwise exclusive or". Each bit of the output is the same as the corresponding bit in x if that bit in y is 0, and it's the complement of the bit in x if that bit in y is 1.
+
+
 ## [Hacks 1](https://www.techiedelight.com/bit-hacks-part-1-basic/)
 ### problem 1: Determine whether an integer is even / odd 
 `if (n & 1) == 1:`
